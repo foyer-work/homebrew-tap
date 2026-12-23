@@ -6,6 +6,8 @@ Install [Thine](https://www.thine.com/desktop) on an Apple silicon Mac with macO
 
 ```sh
 brew tap foyer-work/tap
+# If your version of Homebrew requires trust, review the cask and run
+# brew trust --cask foyer-work/tap/thine
 brew install --cask foyer-work/tap/thine
 ```
 
